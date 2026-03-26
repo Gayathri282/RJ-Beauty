@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a1a0e"/>
+      <stop offset="100%" stop-color="#1a0a05"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0c060"/>
+      <stop offset="40%" stop-color="#e8a020"/>
+      <stop offset="70%" stop-color="#ffd875"/>
+      <stop offset="100%" stop-color="#c07810"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b4c8"/>
+      <stop offset="100%" stop-color="#c87898"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="110" cy="110" r="105" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2"/>
+
+  <!-- Decorative inner ring -->
+  <circle cx="110" cy="110" r="95" fill="none" stroke="url(#goldGrad)" stroke-width="0.6" stroke-dasharray="4 3"/>
+
+  <!-- Lotus petals (top) -->
+  <g transform="translate(110,110)">
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(0) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(30) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(60) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(90) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(120) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(150) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(180) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(210) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(240) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(270) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(300) translate(0,-54)"/>
+    <ellipse rx="8" ry="22" fill="url(#roseGrad)" opacity="0.85" transform="rotate(330) translate(0,-54)"/>
+  </g>
+
+  <!-- Center circle background -->
+  <circle cx="110" cy="110" r="42" fill="#1a0a05"/>
+  <circle cx="110" cy="110" r="40" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="1"/>
+
+  <!-- RJ Text -->
+  <text x="110" y="120" font-family="Georgia, serif" font-size="30" font-weight="bold" 
+        fill="url(#goldGrad)" text-anchor="middle" letter-spacing="3">RJ</text>
+
+  <!-- Bottom text arc -->
+  <path id="bottomArc" d="M 30,110 A 80,80 0 0,0 190,110" fill="none"/>
+  <path id="topArc" d="M 30,110 A 80,80 0 0,1 190,110" fill="none"/>
+
+  <!-- BEAUTY SALON text around bottom -->
+  <text font-family="Georgia, serif" font-size="9" fill="url(#goldGrad)" letter-spacing="3">
+    <textPath href="#bottomArc" startOffset="10%">BEAUTY · SALON · VENNALA</textPath>
+  </text>
+
+  <!-- Small stars/diamonds -->
+  <g fill="url(#goldGrad)" opacity="0.9">
+    <polygon points="110,18 112,24 118,24 113,28 115,34 110,30 105,34 107,28 102,24 108,24" transform="scale(0.6) translate(73,-12)"/>
+  </g>
+</svg>
